@@ -3,26 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FurniSmart</title>
+<title>FurniSmart – Coba Furnitur di Ruanganmu</title>
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 <style>
-  body { margin: 0; font-family: Arial, sans-serif; text-align: center; background: #EAF4FB; color: #0F2A44; }
-  h1 { margin: 16px 0 4px; }
-  model-viewer { width: 100%; height: 70vh; background: #ffffff; }
+  :root {
+    --walnut: #4E3322;   /* cokelat tua */
+    --oak: #8B5E3C;      /* cokelat kayu */
+    --sand: #E8D5BC;     /* krem kayu */
+    --cream: #FAF5EE;    /* latar */
+    --ink: #2B1D14;      /* teks */
+    --muted: #6F5A4A;    /* teks sekunder */
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--cream); color: var(--ink); line-height: 1.5; }
+  header { background: var(--walnut); color: var(--cream); padding: 14px 20px; }
+  header strong { font-size: 20px; letter-spacing: 0.5px; }
+  main { max-width: 560px; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 24px; margin: 8px 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .card { background: #ffffff; border: 1px solid var(--sand); border-radius: 16px; overflow: hidden; }
+  model-viewer { width: 100%; height: 55vh; min-height: 320px; background: #F3EADD; }
+  .ar-btn { position: absolute; left: 12px; right: 12px; bottom: 12px; min-height: 52px; border: 0; border-radius: 12px; background: var(--oak); color: #ffffff; font-size: 17px; font-weight: 700; cursor: pointer; }
+  .ar-btn:active { background: var(--walnut); }
+  .info { padding: 16px; }
+  .info h2 { margin: 0 0 4px; font-size: 18px; }
+  .info p { margin: 0; color: var(--muted); }
+  .steps { margin: 14px 0 0; padding-left: 20px; color: var(--ink); }
+  .steps li { margin-bottom: 6px; }
+  .note { margin-top: 14px; padding: 12px; border-radius: 12px; background: var(--sand); font-size: 14px; }
+  .credit { margin-top: 14px; font-size: 12px; color: var(--muted); }
+  .credit a { color: var(--walnut); }
 </style>
 </head>
 <body>
-<h1>FurniSmart</h1>
-<p>Uji coba AR (model contoh)</p>
-<model-viewer
-  src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
-  ios-src="https://modelviewer.dev/shared-assets/models/Astronaut.usdz"
-  alt="Model 3D contoh"
-  ar
-  ar-modes="webxr scene-viewer quick-look"
-  ar-scale="fixed"
-  camera-controls
-  auto-rotate>
-</model-viewer>
+<header><strong>FurniSmart</strong></header>
+<main>
+  <h1>Coba furnitur di ruanganmu</h1>
+  <p class="sub">Lihat ukuran aslinya lewat kamera HP sebelum membeli.</p>
+
+  <div class="card">
+    <model-viewer
+      src="models/sofa-01.glb"
+      alt="Sofa 3D"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      ar-scale="fixed"
+      camera-controls
+      shadow-intensity="1"
+      auto-rotate>
+      <button slot="ar-button" class="ar-btn">Lihat di Ruanganmu (AR)</button>
+    </model-viewer>
+
+    <div class="info">
+      <h2>Sofa</h2>
+      <p>Perkiraan ukuran: 203 × 99 × 97 cm (panjang × lebar × tinggi).</p>
+      <ol class="steps">
+        <li>Tekan tombol <b>Lihat di Ruanganmu (AR)</b> dan izinkan kamera.</li>
+        <li>Arahkan HP ke lantai, lalu gerakkan pelan ke kiri dan kanan.</li>
+        <li>Setelah lantai terdeteksi, sofa muncul di lantai.</li>
+      </ol>
+      <div class="note">Tombol AR tidak muncul? Buka lewat Chrome (Android) atau Safari (iPhone), dan pastikan HP mendukung AR.</div>
+      <p class="credit">Model 3D: "Sofa" oleh katjagricishina, lisensi CC BY 4.0,
+        <a href="https://sketchfab.com/3d-models/sofa-03550a3529c24611a12aa158747374e0">sumber di Sketchfab</a>.</p>
+    </div>
+  </div>
+</main>
 </body>
 </html>
