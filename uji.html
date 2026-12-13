@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FurniSmart – Uji Skala Model</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+  :root { --walnut:#4E3322; --oak:#8B5E3C; --sand:#E8D5BC; --cream:#FAF5EE; --ink:#2B1D14; --muted:#6F5A4A; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; }
+  header { background:var(--walnut); color:var(--cream); padding:14px 20px; }
+  header strong { font-size:20px; letter-spacing:.5px; }
+  main { max-width:560px; margin:0 auto; padding:20px; }
+  h1 { font-size:22px; margin:6px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 14px; }
+  .card { background:#fff; border:1px solid var(--sand); border-radius:16px; overflow:hidden; margin-bottom:16px; }
+  model-viewer { width:100%; height:50vh; min-height:300px; background:#F3EADD; }
+  .ar-btn { position:absolute; left:12px; right:12px; bottom:12px; min-height:52px; border:0; border-radius:12px; background:var(--oak); color:#fff; font-size:17px; font-weight:700; cursor:pointer; }
+  .ar-btn:active { background:var(--walnut); }
+  .info { padding:16px; }
+  .info h2 { margin:0 0 4px; font-size:18px; }
+  .info p { margin:0 0 8px; color:var(--muted); }
+  .badge { display:inline-block; font-size:13px; padding:4px 10px; border-radius:12px; }
+  .ok { background:#E4EBD9; color:#2F4A2A; }
+  .est { background:#F0E0C0; color:#6B4F1D; }
+  .list { display:flex; flex-direction:column; gap:8px; }
+  .item { text-align:left; min-height:48px; padding:10px 14px; border:1px solid var(--sand); border-radius:12px; background:#fff; color:var(--ink); font-size:15px; cursor:pointer; }
+  .item[aria-pressed="true"] { border:2px solid var(--oak); background:var(--sand); font-weight:700; }
+  .tips { margin-top:16px; padding:12px; border-radius:12px; background:var(--sand); font-size:14px; }
+</style>
+</head>
+<body>
+<header><strong>FurniSmart · Uji skala model</strong></header>
+<main>
+  <h1>Cek ukuran tiap furnitur</h1>
+  <p class="sub">Pilih furnitur, lalu tekan tombol AR di HP untuk membandingkan ukurannya dengan benda asli.</p>
+
+  <div class="card">
+    <model-viewer id="mv" src="models/sofa-01.glb" alt="Furnitur 3D" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-controls shadow-intensity="1" auto-rotate>
+      <button slot="ar-button" class="ar-btn">Lihat di Ruanganmu (AR)</button>
+    </model-viewer>
+    <div class="info">
+      <h2 id="nama">Memuat...</h2>
+      <p id="ukuran"></p>
+      <span id="status" class="badge"></span>
+    </div>
+  </div>
+
+  <div id="daftar" class="list"></div>
+
+  <div class="tips">Cara cek: tandai 1 meter di lantai dengan pita atau meteran, lalu bandingkan dengan model di AR. Kalau ukurannya terlalu jauh, catat namanya dan kabari saya.</div>
+</main>
+<script>
+const mv = document.getElementById('mv');
+const nama = document.getElementById('nama');
+const ukuran = document.getElementById('ukuran');
+const status = document.getElementById('status');
+const daftar = document.getElementById('daftar');
+
+function pilih(p, tombol) {
+  mv.src = p.file;
+  mv.alt = p.nama;
+  nama.textContent = p.nama;
+  ukuran.textContent = 'Perkiraan ukuran: ' + p.panjang_cm + ' × ' + p.lebar_cm + ' × ' + p.tinggi_cm + ' cm (panjang × lebar × tinggi)';
+  status.textContent = p.ukuran_terverifikasi ? 'Ukuran sesuai data' : 'Ukuran perkiraan, perlu dicek';
+  status.className = 'badge ' + (p.ukuran_terverifikasi ? 'ok' : 'est');
+  document.querySelectorAll('.item').forEach(function (b) { b.setAttribute('aria-pressed', b === tombol ? 'true' : 'false'); });
+}
+
+fetch('produk.json')
+  .then(function (r) { return r.json(); })
+  .then(function (list) {
+    list.forEach(function (p, i) {
+      const b = document.createElement('button');
+      b.className = 'item';
+      b.textContent = p.nama + ' (' + p.kategori + ')';
+      b.addEventListener('click', function () { pilih(p, b); });
+      daftar.appendChild(b);
+      if (i === 0) pilih(p, b);
+    });
+  })
+  .catch(function () { nama.textContent = 'Gagal memuat produk.json'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+KREDIT MODEL 3D (lisensi CC BY 4.0, ukuran disesuaikan oleh pembuat website)
+
+1. Sofa (models/sofa-01.glb)
+   Pembuat : katjagricishina
+   Sumber  : https://sketchfab.com/3d-models/sofa-03550a3529c24611a12aa158747374e0
+
+2. Couch (models/sofa-sudut.glb)
+   Pembuat : Mateusz Woliński
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/couch-c48637d694b04666b93f892dfdc30cdc
+
+3. Dining_chair_241120 (models/kursi-makan.glb)
+   Pembuat : 3D Error 404
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/dining-chair-241120-a5aa4613bc5b46baba4d9254d6c9c038
+
+4. Victorian chair (models/kursi-victorian.glb)
+   Pembuat : BATRIC_18
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/victorian-chair-6479a1900b614b59b26784c3a7922eb3
+
+5. dining table (models/meja-makan-4-kursi.glb)
+   Pembuat : Jelvehkar
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/dining-table-f852064a2ddb40419f7c764b3cfb0d3e
+
+6. Dining Table (models/meja-makan-kecil.glb)
+   Pembuat : DKDTheGreat1
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/dining-table-4db08c2a400246e9870961c50c22b25e
+
+7. Wardrobe (models/lemari-pakaian.glb)
+   Pembuat : rizky alamsyah
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/wardrobe-e48bb01993c7464ea09a02465c87d25d
+
+8. European style dining cabinet (models/lemari-makan.glb)
+   Pembuat : DailyArt
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/european-style-dining-cabinet-c8717576f2244716b3abf321065f2b9a
+
+9. Princess bed (models/tempat-tidur-princess.glb)
+   Pembuat : cebraVFX
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/princess-bed-3ed408980a9b4f9396a7f7c48ec50aa4
+
+10. Bed 07 (models/tempat-tidur-07.glb)
+   Pembuat : Doaa Sheha
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/bed-07-95e58eda71e8438fbf0be4169fefef86
+
+11. Kitchen cabinet 1 (models/kabinet-dapur.glb)
+   Pembuat : ms_Butor
+   Lisensi : CC-BY-4.0
+   Sumber  : https://sketchfab.com/3d-models/kitchen-cabinet-1-6ad39b0f52ad439ea12cbfdc1a1dd37f
