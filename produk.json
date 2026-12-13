@@ -7,7 +7,7 @@
     "lebar_cm": 99,
     "tinggi_cm": 97,
     "file": "models/sofa-01.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 2,
@@ -17,7 +17,7 @@
     "lebar_cm": 120,
     "tinggi_cm": 115,
     "file": "models/sofa-sudut.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 3,
@@ -27,17 +27,17 @@
     "lebar_cm": 53,
     "tinggi_cm": 90,
     "file": "models/kursi-makan.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 4,
     "nama": "Kursi klasik tinggi",
     "kategori": "kursi",
-    "panjang_cm": 77,
-    "lebar_cm": 65,
-    "tinggi_cm": 146,
+    "panjang_cm": 58,
+    "lebar_cm": 49,
+    "tinggi_cm": 110,
     "file": "models/kursi-victorian.glb",
-    "ukuran_terverifikasi": true
+    "ukuran_terverifikasi": false
   },
   {
     "id": 5,
@@ -47,7 +47,7 @@
     "lebar_cm": 152,
     "tinggi_cm": 95,
     "file": "models/meja-makan-4-kursi.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 6,
@@ -57,7 +57,7 @@
     "lebar_cm": 120,
     "tinggi_cm": 92,
     "file": "models/meja-makan-kecil.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 7,
@@ -67,7 +67,7 @@
     "lebar_cm": 79,
     "tinggi_cm": 196,
     "file": "models/lemari-pakaian.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 8,
@@ -77,7 +77,7 @@
     "lebar_cm": 55,
     "tinggi_cm": 187,
     "file": "models/lemari-makan.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 9,
@@ -87,7 +87,7 @@
     "lebar_cm": 188,
     "tinggi_cm": 163,
     "file": "models/tempat-tidur-princess.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 10,
@@ -97,15 +97,15 @@
     "lebar_cm": 160,
     "tinggi_cm": 68,
     "file": "models/tempat-tidur-07.glb",
-    "ukuran_terverifikasi": false
+    "ukuran_terverifikasi": true
   },
   {
     "id": 11,
     "nama": "Kabinet dapur gantung",
     "kategori": "kitchen set",
-    "panjang_cm": 60,
-    "lebar_cm": 37,
-    "tinggi_cm": 38,
+    "panjang_cm": 90,
+    "lebar_cm": 55,
+    "tinggi_cm": 57,
     "file": "models/kabinet-dapur.glb",
     "ukuran_terverifikasi": false
   }
